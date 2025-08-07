@@ -1,0 +1,51 @@
+.Conpics
+{
+
+  position: relative;
+  width: 30%;
+  height: 450px;
+  display: flex;
+  flex-direction: column;
+ // border: 1px solid pink;
+}
+.Conpics:first-child {
+  margin-top: -50px;
+}
+.Conpics:last-child {
+  margin-top: -50px;
+}
+
+.Mpic1
+{
+  width: 100%;
+  height: 200px;
+  background-size: cover;
+  // background-size: contain; 
+  background-repeat: no-repeat;
+  background-position: center;
+  box-sizing: border-box;
+  overflow: hidden;
+ 
+}
+.Mh1
+ {
+   color: white;
+   font-size: 12px;
+   margin-left: 12px;
+}
+.Mh2 p
+{
+  color: white;
+  padding-right: 25px;
+  margin-left: 12px;
+}
+.ConpicsBtn
+{
+  width: 140px;
+  height: 30px;
+  background-color: gray;
+  color: white;
+  margin-left: 12px;
+  border: none;
+  cursor: pointer;
+}
